@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CurmyStore ⚽</title>
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Nuestro archivo de estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================
+       ENCABEZADO
+  ===================== -->
+  <header>
+    <div class="header-inner">
+      <h1 class="logo">Curmy<span>Store</span></h1>
+      <button class="cart-btn" id="cartToggle">
+        🛒
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================
+       BANNER HERO
+  ===================== -->
+  <div class="hero">
+    <h2>⚽ Tu outfitt comienza aca</h2>
+    <p>Camisetas, shorts y más — todo para la moda que te gusta</p>
+  </div>
+
+  <!-- =====================
+       FILTROS DE CATEGORÍA
+  ===================== -->
+  <div class="filters" id="filters">
+    <button class="filter-btn active" data-cat="todos">🌐 Todos</button>
+    <button class="filter-btn" data-cat="camisetas">👕 Camisetas</button>
+    <button class="filter-btn" data-cat="shorts">🩳 Shorts Fútbol</button>
+    <button class="filter-btn" data-cat="streetwear">🔥 Streetwear</button>
+  </div>
+
+  <!-- =====================
+       GRILLA DE PRODUCTOS
+       (JS inserta las tarjetas aquí)
+  ===================== -->
+  <main>
+    <div class="products-grid" id="productsGrid"></div>
+  </main>
+
+  <!-- =====================
+       PANEL DEL CARRITO
+  ===================== -->
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2>Tu Carrito</h2>
+      <button class="close-btn" id="cartClose">✕</button>
+    </div>
+
+    <!-- Lista de ítems (JS la llena dinámicamente) -->
+    <ul class="cart-items" id="cartItems"></ul>
+
+    <!-- Mensaje cuando está vacío -->
+    <p class="empty-msg" id="emptyMsg">
+      <span>🛒</span>Tu carrito está vacío
+    </p>
+
+    <!-- Pie con total y botón de compra -->
+    <div class="cart-footer" id="cartFooter">
+      <div class="total-row">
+        <span>Total:</span>
+        <span class="total-price" id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Comprar ahora 🎉</button>
+    </div>
+  </aside>
+
+  <!-- =====================
+       TOAST (aviso de talla)
+  ===================== -->
+  <div class="toast" id="toast">⚠️ Seleccioná una talla antes de agregar</div>
+
+  <!-- Nuestro archivo de lógica — va al final para que el HTML esté cargado -->
+  <script src="app.js"></script>
+
+</body>
+</html>
